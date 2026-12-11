@@ -116,3 +116,10 @@ h2{font-size:30px}
 .cv-citations strong{font-weight:600;color:var(--ink)}
 @media(max-width:700px){.cv-row{font-size:14px}.cv-row span:last-child{font-size:12px}.cv-row.cv-org{margin-top:20px}.cv-detail,.cv-citations{font-size:13px}.cv-section h2{font-size:23px}}
 @media print{.cv-row{font-size:10pt}.cv-detail,.cv-citations{font-size:9pt}.cv-row.cv-org{margin-top:12px}}
+
+/* Homepage readability: larger education labels, stacked roles. */
+.education .small-label{font-size:11px;margin-bottom:6px}
+.education strong{font-size:15px}
+.education span:last-child{font-size:13px}
+.research-topics .role-label+.role-label{margin-top:2px}
+@media(max-width:700px){.education .small-label{font-size:10px}.education strong{font-size:14px}.education span:last-child{font-size:12px}}
